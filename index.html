@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mr Eigen | Propreté, Rigueur et Confiance</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <style>
+        .hero-gradient { background: linear-gradient(135deg, #fefaf0 0%, #e2e8f0 100%); }
+        .glass { background: rgba(255, 255, 255, 0.8); backdrop-filter: blur(10px); }
+    </style>
+</head>
+<body class="bg-slate-50 text-gray-800">
+
+    <nav class="fixed w-full z-50 glass shadow-sm px-6 py-4 flex justify-between items-center">
+        <img src="logo.jpg" alt="Mr Eigen Logo" class="h-12 w-auto rounded-full">
+        <div class="space-x-6 hidden md:flex font-medium">
+            <a href="#accueil" class="hover:text-blue-600 transition">Accueil</a>
+            <a href="#realisations" class="hover:text-blue-600 transition">Réalisations</a>
+            <a href="#temoignages" class="hover:text-blue-600 transition">Avis</a>
+            <a href="#inscription" class="bg-black text-white px-4 py-2 rounded-lg">S'inscrire</a>
+        </div>
+        <button class="md:hidden text-2xl">☰</button>
+    </nav>
+
+    <section id="accueil" class="pt-32 pb-20 px-6 hero-gradient">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-12">
+            <div class="md:w-1/2">
+                <h1 class="text-5xl font-bold leading-tight mb-6">L'excellence de la <span class="text-blue-600">propreté</span> au Bénin.</h1>
+                <p class="text-lg text-gray-600 mb-8">Mr Eigen n'est pas qu'une entreprise de nettoyage. C'est un engagement : la rigueur au service de votre bien-être et la confiance comme fondation de notre relation.</p>
+                <a href="#inscription" class="bg-blue-600 text-white px-8 py-4 rounded-full shadow-lg hover:bg-blue-700 transition">Commencer l'expérience</a>
+            </div>
+            <div class="md:w-1/2 relative">
+                <div class="w-full h-80 bg-blue-100 rounded-2xl overflow-hidden shadow-2xl flex items-center justify-center">
+                    <img src="logo.jpg" class="w-64 opacity-20 absolute">
+                    <p class="relative z-10 text-2xl italic font-serif text-blue-900 px-10 text-center">"La propreté est l'image de la rigueur."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="realisations" class="py-20 bg-white">
+        <h2 class="text-3xl font-bold text-center mb-12">Nos Réalisations</h2>
+        <div class="swiper mySwiper max-w-5xl mx-auto">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide p-4"><div class="h-64 bg-gray-200 rounded-xl flex items-center justify-center">Chantier A (Image)</div></div>
+                <div class="swiper-slide p-4"><div class="h-64 bg-gray-200 rounded-xl flex items-center justify-center">Bureaux B (Image)</div></div>
+                <div class="swiper-slide p-4"><div class="h-64 bg-gray-200 rounded-xl flex items-center justify-center">Villa C (Image)</div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="temoignages" class="py-20 bg-slate-100">
+        <h2 class="text-3xl font-bold text-center mb-12">Ce que disent nos clients</h2>
+        <div class="max-w-4xl mx-auto overflow-x-auto shadow-xl rounded-lg bg-white">
+            <table class="w-full text-left">
+                <thead class="bg-gray-50">
+                    <tr>
+                        <th class="p-4">Client</th>
+                        <th class="p-4">Commentaire</th>
+                    </tr>
+                </thead>
+                <tbody id="comments-table">
+                    <tr class="border-t">
+                        <td class="p-4 font-bold">Koffi A.</td>
+                        <td class="p-4 text-gray-600">"Service impeccable et équipe très ponctuelle."</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <section id="inscription" class="py-20 px-6">
+        <div class="max-w-md mx-auto bg-white p-8 rounded-3xl shadow-2xl border border-gray-100">
+            <h2 class="text-2xl font-bold mb-6 text-center">Rejoindre la communauté</h2>
+            <form id="registrationForm" class="space-y-4">
+                <input type="text" name="nom" placeholder="Nom" required class="w-full p-3 border rounded-xl">
+                <input type="text" name="prenom" placeholder="Prénom" required class="w-full p-3 border rounded-xl">
+                <input type="email" name="email" placeholder="Email" required class="w-full p-3 border rounded-xl">
+                <input type="tel" name="contact" placeholder="Contact (WhatsApp)" required class="w-full p-3 border rounded-xl">
+                <button type="submit" class="w-full bg-black text-white py-3 rounded-xl hover:bg-gray-800 transition">S'inscrire</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="bg-gray-900 text-white py-10 px-6">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 text-sm">
+            <div>
+                <h3 class="font-bold mb-4">Mr Eigen</h3>
+                <p>Propreté, rigueur et confiance au cœur de Cotonou.</p>
+            </div>
+            <div>
+                <h3 class="font-bold mb-4">Contact</h3>
+                <p>📞 +229 XX XX XX XX</p>
+                <p>📍 Cotonou, Bénin</p>
+            </div>
+            <div>
+                <h3 class="font-bold mb-4">Légal</h3>
+                <p>IFU: [Votre Numéro]</p>
+                <p>RCCM: [Votre Numéro]</p>
+            </div>
+        </div>
+        <div class="text-center mt-10 border-t border-gray-800 pt-6">
+            &copy; 2025 Mr Eigen. Tous droits réservés.
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script>
+        var swiper = new Swiper(".mySwiper", { slidesPerView: 2, spaceBetween: 30, pagination: { clickable: true } });
+    </script>
+</body>
+</html>
